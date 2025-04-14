@@ -5,7 +5,7 @@
   - pydantic (data validation)
   - sqlalchemy (ORM)
 
-# Database: PostgreSQL
+# Database: PostgreSQL - Supabase
  - Using SQLAlchemy as ORM (2.0.23)
  - Using psycopg2-binary (2.9.9) as PostgreSQL adapter
 
